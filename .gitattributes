@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.ico binary
+*.png binary
+*.test-save binary
+vendor/* linguist-vendored
